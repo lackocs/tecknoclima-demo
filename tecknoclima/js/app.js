@@ -5,13 +5,13 @@
     es: {
       skip: "Saltar al contenido",
       brandPlace: "Sant Andreu · Barcelona",
-      navServices: "Servicios",
+      navSolutions: "Soluciones",
       navQuote: "Presupuesto",
       navVisit: "Tienda",
       heroEyebrow: "TECKNOCLIMA · Sant Andreu, Barcelona",
       heroTitle: "Clima preciso para tu casa o local.",
       heroLead: "Instalación, mantenimiento y reparación de aire acondicionado, climatización, calefacción y aerotermia en Sant Andreu y Barcelona.",
-      heroQuote: "Pedir presupuesto",
+      heroQuote: "Presupuesto por WhatsApp",
       heroCall: "Llamar ahora",
       heroNote: "Tienda en Av. Meridiana 482 · WhatsApp y teléfono 676 07 77 70",
       trustKicker: "Valoración en Google",
@@ -21,20 +21,39 @@
       statusOpen: "Abierto ahora",
       statusClosed: "Cerrado ahora",
       statusMeta: "Lun–Jue 8:30–13:00 · 15:00–18:30 · Vie 8:30–13:00 · 15:00–18:00",
+      showKicker: "Soluciones",
+      showTitle: "Clima pensado para el espacio, no al revés.",
+      showLead: "Viviendas, locales y aerotermia en Barcelona, con instalación, mantenimiento y servicio técnico.",
+      bento1Kicker: "Residencial",
+      bento1Title: "Viviendas y pisos en Barcelona",
+      bento1Text: "Aire acondicionado y climatización para casas y pisos, con visita y presupuesto.",
+      bento2Kicker: "Comercial",
+      bento2Title: "Conductos y locales comerciales",
+      bento2Text: "Climatización de locales, oficinas y espacios de trabajo en Barcelona.",
+      bento3Kicker: "Control",
+      bento3Title: "Aerotermia y control inteligente",
+      bento3Text: "Aerotermia, calefacción y control de temperatura para el confort diario.",
       servicesKicker: "Servicios",
-      servicesTitle: "Climatización completa, de la instalación al servicio técnico.",
-      servicesLead: "Aire acondicionado, climatización, calefacción y aerotermia para viviendas y locales en Barcelona.",
+      servicesTitle: "De la instalación al servicio técnico.",
       svc1Title: "Instalación de aire acondicionado",
-      svc1Text: "Montaje de equipos de aire acondicionado para viviendas y locales, con visita y presupuesto.",
+      svc1Text: "Montaje de equipos de aire acondicionado para viviendas y locales.",
       svc2Title: "Climatización de locales y viviendas",
-      svc2Text: "Soluciones de climatización para el confort de casas, pisos y espacios comerciales.",
+      svc2Text: "Soluciones de climatización para casas, pisos y espacios comerciales.",
       svc3Title: "Aerotermia y calefacción",
-      svc3Text: "Instalación y servicio de aerotermia y calefacción para mantener el confort todo el año.",
+      svc3Text: "Instalación y servicio de aerotermia y calefacción.",
       svc4Title: "Mantenimiento y servicio técnico",
       svc4Text: "Revisión, mantenimiento y reparación de equipos de climatización y calefacción.",
+      processKicker: "Cómo trabajamos",
+      processTitle: "Tres pasos claros, de la consulta al servicio.",
+      stepATitle: "Estudio y presupuesto claro",
+      stepAText: "Nos cuentas el espacio y el trabajo. Te preparamos un presupuesto antes de empezar.",
+      stepBTitle: "Instalación limpia",
+      stepBText: "Instalamos el equipo de climatización, calefacción o aerotermia con cuidado en tu vivienda o local.",
+      stepCTitle: "Puesta en marcha y servicio técnico",
+      stepCText: "Dejamos el sistema en marcha y seguimos con mantenimiento y reparación en Barcelona.",
       wizardKicker: "Presupuesto rápido",
       wizardTitle: "Calcula qué equipo necesitas",
-      wizardLead: "Elige el tipo de espacio, los metros aproximados y el trabajo. Preparamos un mensaje listo para WhatsApp. El equipo y el presupuesto los confirma TECKNOCLIMA.",
+      wizardLead: "Elige el espacio, mueve los metros y dinos el trabajo. El mensaje sale listo para WhatsApp. El equipo y el presupuesto los confirma TECKNOCLIMA.",
       wizardPoint1: "Sin precios inventados: cada caso se valora en la tienda o por WhatsApp.",
       wizardPoint2: "Un solo toque para enviar la solicitud al 676 07 77 70.",
       wizardPoint3: "También puedes llamar en horario de tienda.",
@@ -44,9 +63,7 @@
       spaceLocal: "Local",
       spaceLocalHint: "Comercio u oficina",
       step2Legend: "Superficie aproximada",
-      area1: "Menos de 50 m²",
-      area5: "Más de 200 m²",
-      area6: "No lo sé",
+      areaUnknown: "No sé los metros",
       step3Legend: "¿Qué necesitas?",
       jobInstall: "Instalación",
       jobInstallHint: "Equipo nuevo o sustitución",
@@ -55,7 +72,7 @@
       jobRepair: "Reparación",
       jobRepairHint: "Avería o mal funcionamiento",
       jobAero: "Aerotermia / calefacción",
-      jobAeroHint: "Calor y confort en invierno",
+      jobAeroHint: "Calor y control de temperatura",
       step4Legend: "Tus datos para el presupuesto",
       fieldName: "Nombre",
       fieldPhone: "Teléfono",
@@ -81,6 +98,18 @@
       why3Text: "Cuéntanos el trabajo por teléfono o WhatsApp y pide presupuesto antes de empezar.",
       why4Title: "Sant Andreu y Barcelona",
       why4Text: "Instalación, mantenimiento y reparación de climatización en Barcelona y Sant Andreu.",
+      faqKicker: "Preguntas",
+      faqTitle: "Lo que suelen preguntar antes de llamar.",
+      faq1Q: "¿Trabajáis en Barcelona y Sant Andreu?",
+      faq1A: "Sí. TECKNOCLIMA hace instalación, mantenimiento y reparación de climatización en Barcelona y Sant Andreu. La tienda está en Avinguda Meridiana, 482, local 5.",
+      faq2Q: "¿Hacéis instalaciones en viviendas y en locales?",
+      faq2A: "Sí. Trabajamos aire acondicionado y climatización tanto en viviendas y pisos como en locales comerciales.",
+      faq3Q: "¿También hacéis mantenimiento y reparación?",
+      faq3A: "Sí. Además de la instalación, ofrecemos mantenimiento y servicio técnico de climatización y calefacción.",
+      faq4Q: "¿Cómo pido un presupuesto?",
+      faq4A: "Llama o escribe por WhatsApp al 676 07 77 70, o usa el formulario de esta página. Te confirmamos el equipo y el presupuesto según tu caso.",
+      faq5Q: "¿Cuál es el horario de la tienda?",
+      faq5A: "Lunes a jueves: 8:30–13:00 y 15:00–18:30. Viernes: 8:30–13:00 y 15:00–18:00. Sábado y domingo: cerrado.",
       locKicker: "Tienda y horario",
       locTitle: "Ven a vernos en Sant Andreu.",
       locPhoneNote: "Teléfono y WhatsApp",
@@ -97,6 +126,7 @@
       errFields: "Completa nombre, teléfono y barrio o código postal.",
       errPhone: "Introduce un teléfono válido.",
       waIntro: "Hola TECKNOCLIMA, quiero un presupuesto:",
+      areaUnknownValue: "No lo sé",
       labels: {
         space: "Espacio",
         area: "Superficie",
@@ -107,12 +137,6 @@
         details: "Detalles",
         vivienda: "Vivienda",
         local: "Local",
-        lt50: "Menos de 50 m²",
-        "50-80": "50–80 m²",
-        "80-120": "80–120 m²",
-        "120-200": "120–200 m²",
-        gt200: "Más de 200 m²",
-        unknown: "No lo sé",
         instalacion: "Instalación",
         mantenimiento: "Mantenimiento",
         reparacion: "Reparación",
@@ -127,13 +151,13 @@
     ca: {
       skip: "Salta al contingut",
       brandPlace: "Sant Andreu · Barcelona",
-      navServices: "Serveis",
+      navSolutions: "Solucions",
       navQuote: "Pressupost",
       navVisit: "Botiga",
       heroEyebrow: "TECKNOCLIMA · Sant Andreu, Barcelona",
       heroTitle: "Clima precís per a casa teva o el teu local.",
       heroLead: "Instal·lació, manteniment i reparació d'aire condicionat, climatització, calefacció i aerotèrmia a Sant Andreu i Barcelona.",
-      heroQuote: "Demanar pressupost",
+      heroQuote: "Pressupost per WhatsApp",
       heroCall: "Trucar ara",
       heroNote: "Botiga a l'Av. Meridiana 482 · WhatsApp i telèfon 676 07 77 70",
       trustKicker: "Valoració a Google",
@@ -143,20 +167,39 @@
       statusOpen: "Obert ara",
       statusClosed: "Tancat ara",
       statusMeta: "Dl–Dj 8:30–13:00 · 15:00–18:30 · Dv 8:30–13:00 · 15:00–18:00",
+      showKicker: "Solucions",
+      showTitle: "Clima pensat per a l'espai, no al revés.",
+      showLead: "Habitatges, locals i aerotèrmia a Barcelona, amb instal·lació, manteniment i servei tècnic.",
+      bento1Kicker: "Residencial",
+      bento1Title: "Habitatges i pisos a Barcelona",
+      bento1Text: "Aire condicionat i climatització per a cases i pisos, amb visita i pressupost.",
+      bento2Kicker: "Comercial",
+      bento2Title: "Conductes i locals comercials",
+      bento2Text: "Climatització de locals, oficines i espais de treball a Barcelona.",
+      bento3Kicker: "Control",
+      bento3Title: "Aerotèrmia i control intel·ligent",
+      bento3Text: "Aerotèrmia, calefacció i control de temperatura per al confort diari.",
       servicesKicker: "Serveis",
-      servicesTitle: "Climatització completa, de la instal·lació al servei tècnic.",
-      servicesLead: "Aire condicionat, climatització, calefacció i aerotèrmia per a habitatges i locals a Barcelona.",
+      servicesTitle: "De la instal·lació al servei tècnic.",
       svc1Title: "Instal·lació d'aire condicionat",
-      svc1Text: "Muntatge d'equips d'aire condicionat per a habitatges i locals, amb visita i pressupost.",
+      svc1Text: "Muntatge d'equips d'aire condicionat per a habitatges i locals.",
       svc2Title: "Climatització de locals i habitatges",
-      svc2Text: "Solucions de climatització per al confort de cases, pisos i espais comercials.",
+      svc2Text: "Solucions de climatització per a cases, pisos i espais comercials.",
       svc3Title: "Aerotèrmia i calefacció",
-      svc3Text: "Instal·lació i servei d'aerotèrmia i calefacció per mantenir el confort tot l'any.",
+      svc3Text: "Instal·lació i servei d'aerotèrmia i calefacció.",
       svc4Title: "Manteniment i servei tècnic",
       svc4Text: "Revisió, manteniment i reparació d'equips de climatització i calefacció.",
+      processKicker: "Com treballem",
+      processTitle: "Tres passos clars, de la consulta al servei.",
+      stepATitle: "Estudi i pressupost clar",
+      stepAText: "Ens expliques l'espai i la feina. Et preparem un pressupost abans de començar.",
+      stepBTitle: "Instal·lació neta",
+      stepBText: "Instal·lem l'equip de climatització, calefacció o aerotèrmia amb cura a casa teva o al local.",
+      stepCTitle: "Posada en marxa i servei tècnic",
+      stepCText: "Deixem el sistema en marxa i seguim amb manteniment i reparació a Barcelona.",
       wizardKicker: "Pressupost ràpid",
       wizardTitle: "Calcula quin equip necessites",
-      wizardLead: "Tria el tipus d'espai, els metres aproximats i la feina. Preparem un missatge a punt per a WhatsApp. L'equip i el pressupost els confirma TECKNOCLIMA.",
+      wizardLead: "Tria l'espai, mou els metres i digues-nos la feina. El missatge surt a punt per a WhatsApp. L'equip i el pressupost els confirma TECKNOCLIMA.",
       wizardPoint1: "Sense preus inventats: cada cas es valora a la botiga o per WhatsApp.",
       wizardPoint2: "Un sol toc per enviar la sol·licitud al 676 07 77 70.",
       wizardPoint3: "També pots trucar en horari de botiga.",
@@ -166,9 +209,7 @@
       spaceLocal: "Local",
       spaceLocalHint: "Comerç o oficina",
       step2Legend: "Superfície aproximada",
-      area1: "Menys de 50 m²",
-      area5: "Més de 200 m²",
-      area6: "No ho sé",
+      areaUnknown: "No sé els metres",
       step3Legend: "Què necessites?",
       jobInstall: "Instal·lació",
       jobInstallHint: "Equip nou o substitució",
@@ -177,7 +218,7 @@
       jobRepair: "Reparació",
       jobRepairHint: "Avaria o mal funcionament",
       jobAero: "Aerotèrmia / calefacció",
-      jobAeroHint: "Calor i confort a l'hivern",
+      jobAeroHint: "Calor i control de temperatura",
       step4Legend: "Les teves dades per al pressupost",
       fieldName: "Nom",
       fieldPhone: "Telèfon",
@@ -203,6 +244,18 @@
       why3Text: "Explica'ns la feina per telèfon o WhatsApp i demana pressupost abans de començar.",
       why4Title: "Sant Andreu i Barcelona",
       why4Text: "Instal·lació, manteniment i reparació de climatització a Barcelona i Sant Andreu.",
+      faqKicker: "Preguntes",
+      faqTitle: "El que solen preguntar abans de trucar.",
+      faq1Q: "Treballieu a Barcelona i Sant Andreu?",
+      faq1A: "Sí. TECKNOCLIMA fa instal·lació, manteniment i reparació de climatització a Barcelona i Sant Andreu. La botiga és a l'Avinguda Meridiana, 482, local 5.",
+      faq2Q: "Feu instal·lacions en habitatges i en locals?",
+      faq2A: "Sí. Treballem aire condicionat i climatització tant en habitatges i pisos com en locals comercials.",
+      faq3Q: "També feu manteniment i reparació?",
+      faq3A: "Sí. A més de la instal·lació, oferim manteniment i servei tècnic de climatització i calefacció.",
+      faq4Q: "Com demano un pressupost?",
+      faq4A: "Truca o escriu per WhatsApp al 676 07 77 70, o fes servir el formulari d'aquesta pàgina. Et confirmem l'equip i el pressupost segons el teu cas.",
+      faq5Q: "Quin és l'horari de la botiga?",
+      faq5A: "Dilluns a dijous: 8:30–13:00 i 15:00–18:30. Divendres: 8:30–13:00 i 15:00–18:00. Dissabte i diumenge: tancat.",
       locKicker: "Botiga i horari",
       locTitle: "Vine a veure'ns a Sant Andreu.",
       locPhoneNote: "Telèfon i WhatsApp",
@@ -219,6 +272,7 @@
       errFields: "Completa nom, telèfon i barri o codi postal.",
       errPhone: "Introdueix un telèfon vàlid.",
       waIntro: "Hola TECKNOCLIMA, vull un pressupost:",
+      areaUnknownValue: "No ho sé",
       labels: {
         space: "Espai",
         area: "Superfície",
@@ -229,12 +283,6 @@
         details: "Detalls",
         vivienda: "Habitatge",
         local: "Local",
-        lt50: "Menys de 50 m²",
-        "50-80": "50–80 m²",
-        "80-120": "80–120 m²",
-        "120-200": "120–200 m²",
-        gt200: "Més de 200 m²",
-        unknown: "No ho sé",
         instalacion: "Instal·lació",
         mantenimiento: "Manteniment",
         reparacion: "Reparació",
@@ -262,6 +310,10 @@
   const confirmPreview = document.getElementById("confirm-preview");
   const confirmWa = document.getElementById("confirm-wa");
   const stepLabel = document.getElementById("wizard-step-label");
+  const areaSlider = document.getElementById("area-slider");
+  const areaValue = document.getElementById("area-value");
+  const areaUnknown = document.getElementById("area-unknown");
+  const header = document.getElementById("site-header");
 
   function t(key) {
     return copy[state.lang][key];
@@ -279,12 +331,10 @@
       const key = el.getAttribute("data-i18n");
       if (copy[lang][key]) el.textContent = copy[lang][key];
     });
-
     document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
       const key = el.getAttribute("data-i18n-placeholder");
       if (copy[lang][key]) el.setAttribute("placeholder", copy[lang][key]);
     });
-
     document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
       const key = el.getAttribute("data-i18n-aria");
       if (copy[lang][key]) el.setAttribute("aria-label", copy[lang][key]);
@@ -361,9 +411,15 @@
 
   function currentPaneValid() {
     if (state.step === 1) return Boolean(paneValue("space"));
-    if (state.step === 2) return Boolean(paneValue("area"));
     if (state.step === 3) return Boolean(paneValue("job"));
     return true;
+  }
+
+  function updateSlider() {
+    const unknown = areaUnknown.checked;
+    areaSlider.disabled = unknown;
+    areaValue.textContent = unknown ? "—" : areaSlider.value;
+    areaSlider.setAttribute("aria-valuenow", areaSlider.value);
   }
 
   function updateWizardChrome() {
@@ -385,9 +441,10 @@
 
   function readForm() {
     const data = new FormData(form);
+    const unknown = areaUnknown.checked;
     return {
       space: String(data.get("space") || ""),
-      area: String(data.get("area") || ""),
+      area: unknown ? t("areaUnknownValue") : `${areaSlider.value} m²`,
       job: String(data.get("job") || ""),
       name: String(data.get("name") || "").trim(),
       phone: String(data.get("phone") || "").trim(),
@@ -406,7 +463,7 @@
     const lines = [
       t("waIntro"),
       `${labels.space}: ${labels[values.space] || values.space}`,
-      `${labels.area}: ${labels[values.area] || values.area}`,
+      `${labels.area}: ${values.area}`,
       `${labels.job}: ${labels[values.job] || values.job}`,
       `${labels.name}: ${values.name}`,
       `${labels.phone}: ${values.phone}`,
@@ -426,12 +483,20 @@
     confirmState.hidden = true;
     state.step = 1;
     showError("");
+    updateSlider();
     updateWizardChrome();
+  }
+
+  function updateHeader() {
+    header.classList.toggle("is-solid", window.scrollY > 24);
   }
 
   document.querySelectorAll(".lang-btn").forEach((btn) => {
     btn.addEventListener("click", () => applyLanguage(btn.getAttribute("data-lang")));
   });
+
+  areaSlider.addEventListener("input", updateSlider);
+  areaUnknown.addEventListener("change", updateSlider);
 
   nextBtn.addEventListener("click", () => {
     if (!currentPaneValid()) {
@@ -470,6 +535,7 @@
   });
 
   document.getElementById("confirm-reset").addEventListener("click", resetWizard);
+  window.addEventListener("scroll", updateHeader, { passive: true });
 
   const reveals = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window) {
@@ -487,5 +553,7 @@
   }
 
   applyLanguage(state.lang);
+  updateSlider();
   updateWizardChrome();
+  updateHeader();
 })();
